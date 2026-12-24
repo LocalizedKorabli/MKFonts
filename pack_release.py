@@ -264,6 +264,9 @@ def main():
         fonts_src = proj["src"]
         if not fonts_src.is_dir():
             print(f"\n  [{key}] 跳过: 源目录不存在")
+            prev = existing.get("fonts", {}).get(key)
+            if prev:
+                metadata["fonts"][key] = prev
             continue
 
         # 取版本号
