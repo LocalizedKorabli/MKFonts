@@ -69,6 +69,14 @@ FONT_PROJECTS = [
             WORKSPACE_DIR / "build_srchelios.py",
         ],
     },
+    {
+        "key": "WarWagon-KO",
+        "src": RELEASES_DIR / "WarWagon-KO" / "fonts",
+        "inputs": [
+            BASE_DIR / "ALS_Wagon",
+            WORKSPACE_DIR / "build_ko.py",
+        ],
+    },
 ]
 
 
