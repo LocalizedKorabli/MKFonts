@@ -1,3 +1,6 @@
+# Python 缓存
+__pycache__/
+
 # 中间构建产物
 Releases/
 SrcHelios-CN/
